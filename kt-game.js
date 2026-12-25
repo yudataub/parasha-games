@@ -8,6 +8,7 @@
      KT.init({ id: "bereshit", title: "בראשית – סידור הבריאה" });
      KT.ok()     – תשובה/צעד נכון (מוסיף 10 נקודות, צליל ומחמאה). KT.ok(2) = 20 נקודות.
      KT.ok(1, key) – עם מזהה שאלה: במשחק שאפשר לחזור בו על שיעור, שאלה שכבר נענתה נכון לא נותנת שוב נקודות.
+     KT.ok(1, null, 5) – נקודות מדויקות (5 על ניסיון שני).
      KT.bad()    – טעות (צליל עדין ומילת עידוד; לא מוריד נקודות).
      KT.init({..., quiet: true}) – נְקֻדּוֹת, רִשּׁוּם וְלוּחַ בְּלִי צְלִילִים וּמַחְמָאוֹת שֶׁל הַשִּׁכְבָה (לְמִשְׂחָק שֶׁיֵּשׁ לוֹ מִשֶּׁלּוֹ).
      KT.stage()  – סוף שלב (29.11.2026): תרועה, קונפטי ומחמאה. במשחק ישן נקרא לבד דרך showLessonSummary וכו' (hookStages).
@@ -22,7 +23,9 @@
     // כֹּה עָשׂוּ תַּנָּאֵינוּ (14.12.2026): 52 הַמִּשְׂחָקִים שֶׁעָבְרוּ מִ-Netlify לְ-kah-asu-games/ (catalog-kit/kah_asu_games/build.py --ids)
     { e: "📜", t: "כֹּה עָשׂוּ תַּנָּאֵינוּ", home: "https://sfarim.kol-toda.co.il/%D7%A1%D7%A4%D7%A8%D7%99%20%D7%99%D7%94%D7%95%D7%93%D7%94%20%D7%98%D7%90%D7%95%D7%91/%D7%9B%D7%94%20%D7%A2%D7%A9%D7%95%20%D7%AA%D7%A0%D7%90%D7%99%D7%A0%D7%95%20%D7%94%D7%97%D7%93%D7%A9.html", games: "kah-01-shem-hameforash kah-02-pidyon-haben kah-03-kibud-em kah-04-kavod-tora kah-05-gal-egozim kah-06-ir-shekana kah-07-akiva-vrachel kah-08-avanim-shchaku kah-09-meuchar-lveitmidrash kah-10-neheneh-meamalo kah-11-tfilat-nachriya kah-12-ir-shel-zahav kah-13-bikur-cholim kah-14-mitpalel-mekatzer kah-15-tarnegol-ner-chamor kah-16-dagim-vshual kah-17-mim-rishonim kah-18-yochanan-hasandlar kah-19-krishat-shma kah-20-tzedaka-bat kah-21-magefa-talmidim kah-22-nitzlu-mishodedim kah-23-yeled-hashavui kah-24-heid-al-atzmo kah-25-tzedaka-elazar kah-26-ten-lo-mishelo kah-133-etz-hacharuvim kah-134-sod-hamaasim kah-135-aba-hagashem kah-136-bait-shel-kulam kah-137-sheleg-esh kah-138-nasi-lemalachi kah-139-sod-ohel-kohen kah-140-arba-meot-zehuvim kah-141-seuda-shenelma kah-142-sod-haregel kah-143-hapatish-vhatinok kah-144-sod-hakol-mishamayim kah-145-sod-baaliyat-hagag kah-146-hatzel-hakadosh kah-147-sod-haaron kah-148-hatinok-shegadal kah-149-haotzar kah-150-haashan-lchalot kah-151-hashulchan-hametnadned kah-152-haeven-hameofefet kah-153-haizim-vhadubim kah-154-sod-hatfila kah-155-sod-hayareach kah-156-sod-hayayin kah-157-haarye-vhayeladim kah-158-sod-heafar kah-334-michtavim-mehar-habait kah-335-haletaa-shehitzila kah-336-hanasi-shemazag kah-341-hashual-vehanechama" },
     // שַׁלְשֶׁלֶת הַנְּשִׂיאוּת (24.12.2026): אַרְבַּעַת הַחִידוּנִים שֶׁל dorot/mi-hanasi/ (catalog-kit/build_mi_hanasi.py)
-    { e: "👑", t: "שַׁלְשֶׁלֶת הַנְּשִׂיאוּת", home: "https://www.kol-toda.co.il/dorot/mi-hanasi/", games: "nasi-who nasi-rev nasi-hard nasi-chain" }
+    { e: "👑", t: "שַׁלְשֶׁלֶת הַנְּשִׂיאוּת", home: "https://www.kol-toda.co.il/dorot/mi-hanasi/", games: "nasi-who nasi-rev nasi-hard nasi-chain" },
+    // גְּדוֹלֵי הָאַחֲרוֹנִים (25.12.2026): 71 הַחִידוֹנִים שֶׁל hidonim-acharonim/ (הַחִבּוּר: hidonim-acharonim/kt.js)
+    { e: "🕯️", t: "גְּדוֹלֵי הָאַחֲרוֹנִים", home: "https://www.kol-toda.co.il/hidonim-acharonim/", games: "ach-beit-yosef ach-rema ach-arizal ach-galante ach-levush ach-alkabetz ach-alshich ach-maharal ach-maharsha ach-bach ach-shla ach-tosfot-yom-tov ach-taz ach-shach-hakohen ach-magen-avraham ach-shabazi ach-chacham-tzvi ach-ohr-hachaim ach-yaavetz ach-ramchal ach-besht ach-chida ach-gra ach-noda-beyehuda ach-yesod-veshoresh ach-magid ach-elimelech ach-rashash ach-baal-hatanya ach-chozeh-lublin ach-levi-yitzhak ach-magid-dubno ach-eybeschutz ach-ohev-israel ach-chaim-volozhin ach-baruch-mezhibozh ach-sasov ach-baruch-frankel ach-simcha-bunim ach-mittler ach-nachman ach-rimanov ach-chaim-palachi ach-kotzk ach-ruzhin ach-sanz ach-tzemach-tzedek ach-maharash ach-israel-mishklov ach-chatam-sofer ach-akiva-eiger ach-kitzur ach-salanter ach-hirsch ach-kalisher ach-malbim ach-netziv ach-mohliver ach-abuhatzera ach-ben-ish-hai ach-kaf-hachaim ach-chofetz-chaim ach-or-sameach ach-tzadok-hakohen ach-sonnenfeld ach-reb-chaim-brisk ach-ropshitz ach-montefiore ach-sfat-emet ach-yaakov-meir ach-rashab" }
   ];
   function group() { for (var i = 0; i < GROUPS.length; i++) if ((" " + GROUPS[i].games + " ").indexOf(" " + G.id + " ") !== -1) return GROUPS[i]; return null; }
   var PER_RIGHT = 10, DEFAULT_NAME = "תַּלְמִיד יָקָר";
@@ -380,12 +383,14 @@
   }
 
   /* ---------- ה-API למשחק ---------- */
-  function ok(n, key) {   // key (לֹא חוֹבָה): מַזְהֶה הַשְּׁאֵלָה – שְׁאֵלָה שֶׁכְּבָר נַעַנְתָה נָכוֹן בַּסִּבּוּב לֹא נוֹתֶנֶת שׁוּב נְקֻדּוֹת (חֲזָרָה עַל שִׁעוּר)
+  function ok(n, key, p) {   // p (לֹא חוֹבָה, 25.12.2026): נְקֻדּוֹת מְדֻיָּקוֹת בִּמְקוֹם 10, לְמָשָׁל 5 עַל נִסָּיוֹן שֵׁנִי
+       // key (לֹא חוֹבָה): מַזְהֶה הַשְּׁאֵלָה – שְׁאֵלָה שֶׁכְּבָר נַעַנְתָה נָכוֹן בַּסִּבּוּב לֹא נוֹתֶנֶת שׁוּב נְקֻדּוֹת (חֲזָרָה עַל שִׁעוּר)
     newRunIfEnded();
     if (!R.started) { R.started = true; ping("start"); }
     n = Math.max(1, Math.round(Number(n) || 1));
     if (key != null) { R.seen = R.seen || {}; if (R.seen[key]) n = 0; else R.seen[key] = 1; }
-    R.pts += PER_RIGHT * n; if (n) R.right++; R.answered++; R.streak++; S.right++;
+    var add = p == null ? PER_RIGHT * n : n ? Math.max(0, Math.round(Number(p) || 0)) : 0;
+    R.pts += add; if (n) R.right++; R.answered++; R.streak++; S.right++;
     if (G.quiet) { drawBar(); return; }   // quiet (27.11.2026, מִשְׂחֲקֵי סֵדֶר הַתְּמוּנוֹת): נְקֻדּוֹת בִּלְבַד – לַמִּשְׂחָק יֵשׁ מַחְמָאוֹת וּצְלִילִים מִשֶּׁלּוֹ
     soundStreak(R.streak);
     var head = R.answered < FB_OK.length ? FB_OK[R.answered] : draw("ok10", FB_OK_10);
@@ -399,14 +404,14 @@
         try { if (G.voice) G.voice.pause(); G.voice = new Audio(G.praise.audio + "p" + t + "-" + G.praise.tiers[t].indexOf(head) + ".mp3"); G.voice.play().catch(function () {}); } catch (e) {}
       }
     }
-    var love = draw("love", LOVE_OK);
+    var love = draw("love", loves());
     if (!(G.praise && G.praise.tiers) && PARASHA_PAGE && R.answered >= 3) {   // מַחְמָאוֹת הַמִּשְׁתַּמֵּשׁ + הַקְלָטָה
       var pi = PRAISE.indexOf(draw("praise", PRAISE));
       head = PRAISE[pi]; love = "";
       if (!muted()) { try { if (G.voice) G.voice.pause(); G.voice = new Audio(PRAISE_AUDIO[pi]); G.voice.play().catch(function () {}); } catch (e) {} }
     }
     toast("ok", "<b>" + nm(head) + "</b>" + (love ? "<small>" + love + "</small>" : "") +
-      (R.streak >= 3 ? '<span class="st">🔥 ' + R.streak + " בָּרֶצֶף!</span>" : "") + (n ? ' <span class="st" style="background:#7b5cff">+' + PER_RIGHT * n + "</span>" : ""));
+      (R.streak >= 3 ? '<span class="st">🔥 ' + R.streak + " בָּרֶצֶף!</span>" : "") + (add ? ' <span class="st" style="background:#7b5cff">+' + add + "</span>" : ""));
     drawBar();
   }
   function bad() {
@@ -447,6 +452,7 @@
       try { window[fn] = w; } catch (e) {}
     });
   }
+  function loves() { return (G.praise && G.praise.love) || LOVE_OK; }   // praise.love: מִשְׁפְּטֵי אַהֲבַת ה' שֶׁל סִדְרָה שֶׁאֵינָהּ עַל הַפָּרָשָׁה
   function praiseEnd() {
     var acc = R.answered ? R.right / R.answered : 1;
     return draw(acc >= 0.9 ? "e1" : acc >= 0.6 ? "e2" : "e3", acc >= 0.9 ? END_TOP : acc >= 0.6 ? END_GOOD : END_TRY);
@@ -475,7 +481,7 @@
     if (isEnd) {
       h += '<div class="cele"><span>🎉</span><span>⭐</span><span>🏆</span><span>⭐</span><span>🎉</span></div>' +
         "<h2>" + (m.name ? "כָּל הַכָּבוֹד, " + esc(m.name) + "!" : "כָּל הַכָּבוֹד!") + "</h2>" +
-        '<div class="praise">' + praiseEnd() + "<br><small>" + draw("love", LOVE_OK) + "</small></div>" +
+        '<div class="praise">' + praiseEnd() + "<br><small>" + draw("love", loves()) + "</small></div>" +
         '<div class="big">⭐ ' + R.pts + " נְקֻדּוֹת</div>" +
         '<p class="sub">' + R.right + " תְּשׁוּבוֹת נְכוֹנוֹת בַּמִּשְׂחָק" + (G.title ? " \"" + esc(G.title) + "\"" : "") + "</p>" +
         '<p class="sub" id="ktSend">' + (sendMsg || "") + "</p>";
